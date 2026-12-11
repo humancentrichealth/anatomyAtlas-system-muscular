@@ -1,0 +1,11 @@
+{
+  "system": "muscular",
+  "title": "Muscular & Fascial System (Head/Neck, Trunk/Diaphragm, Pelvic Floor, Upper & Lower Limb Compartments)",
+  "memberRepos": [
+    "anatomyAtlas-musc-head-neck",
+    "anatomyAtlas-musc-lower",
+    "anatomyAtlas-musc-pelvic-floor",
+    "anatomyAtlas-musc-trunk",
+    "anatomyAtlas-musc-upper"
+  ]
+}
